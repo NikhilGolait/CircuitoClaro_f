@@ -1,0 +1,211 @@
+/* ------------------------
+   Global Reset (Native)
+-------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ------------------------
+   Root & Body
+-------------------------*/
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #f4f6f8;
+  color: #111;
+}
+
+/* ------------------------
+   App Wrapper
+-------------------------*/
+.app {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ------------------------
+   Main Content
+-------------------------*/
+.main-content {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ------------------------
+   Sections
+-------------------------*/
+/* ------------------------
+   Sections as Cards
+-------------------------*/
+.section {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 30px 30px;
+  margin-bottom: 50px;
+
+  /* Card effect */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover effect (desktop only) */
+.section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Headings */
+.section h1 {
+  font-size: 2.2rem;
+  margin-bottom: 10px;
+}
+
+.section h2 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  color: #0a0f1c;
+}
+
+/* Text */
+.section p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  max-width: 800px;
+}
+
+/* ------------------------
+   About Section Logo
+-------------------------*/
+.section about-logo {
+  display: block;
+  margin: 0 auto 20px auto;
+  width: 120px;
+  max-width: 40%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ------------------------
+   Responsive Design
+-------------------------*/
+@media (max-width: 768px) {
+  .section {
+    padding: 24px 20px;
+    border-radius: 12px;
+  }
+
+  .section h1 {
+    font-size: 1.8rem;
+  }
+
+  .section h2 {
+    font-size: 1.4rem;
+  }
+
+  .section p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .section {
+    padding: 20px 16px;
+    border-radius: 10px;
+  }
+
+  .section h1 {
+    font-size: 1.6rem;
+  }
+
+  .section h2 {
+    font-size: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .section about-logo {
+    width: 100px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .section about-logo {
+    width: 80px;
+  }
+}
+
+
+/* ------------------------
+   Team Cards with Images
+-------------------------*/
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.team-card {
+  background: #f8fafc;
+  border-radius: 14px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+@media (hover: hover) {
+  .team-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.14);
+  }
+}
+
+/* Profile Image */
+.team-card img {
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+  border: 3px solid #4fc3f7;
+}
+
+/* Text */
+.team-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 6px;
+  color: #0a0f1c;
+}
+
+.designation {
+  font-weight: 600;
+  color: #4fc3f7;
+  margin-bottom: 6px;
+}
+
+.experience {
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Mobile tweak */
+@media (max-width: 480px) {
+  .team-card img {
+    width: 120px;
+    height: 120px;
+  }
+}
